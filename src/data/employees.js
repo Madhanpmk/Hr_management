@@ -1,0 +1,48 @@
+const employees = [
+  {
+    id: 1,
+    name: 'James',
+    avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+    status: 'Pending',
+    employeeId: 'TT-2024-008',
+    fromDate: '30-05-2024',
+    totalLeaveDays: '3 days',
+    daysAgo: '8 d',
+    isFavorite: false,
+  },
+  {
+    id: 2,
+    name: 'James',
+    avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+    status: 'Approved',
+    employeeId: 'TT-2024-008',
+    fromDate: '30-05-2024',
+    totalLeaveDays: '3 days',
+    daysAgo: '8 d',
+    isFavorite: false,
+  },
+  {
+    id: 3,
+    name: 'James',
+    avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+    status: 'Approved',
+    employeeId: 'TT-2024-008',
+    fromDate: '30-05-2024',
+    totalLeaveDays: '3 days',
+    daysAgo: '8 d',
+    isFavorite: false,
+  },
+  {
+    id: 4,
+    name: 'James',
+    avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+    status: 'Approved',
+    employeeId: 'TT-2024-008',
+    fromDate: '30-05-2024',
+    totalLeaveDays: '3 days',
+    daysAgo: '8 d',
+    isFavorite: false,
+  },
+];
+
+export default employees;
